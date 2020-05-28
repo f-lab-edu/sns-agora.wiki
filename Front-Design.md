@@ -1,0 +1,5 @@
+![front1](C:\Users\tax94\Desktop\F-lab\SNS_Project\front1.JPG)
+![front2](C:\Users\tax94\Desktop\F-lab\SNS_Project\front2.JPG)
+![front3](C:\Users\tax94\Desktop\F-lab\SNS_Project\front3.JPG)
+![front4](C:\Users\tax94\Desktop\F-lab\SNS_Project\front4.JPG)
+![front5](C:\Users\tax94\Desktop\F-lab\SNS_Project\front5.JPG)
