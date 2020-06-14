@@ -3,4 +3,4 @@
 아래 링크를 들어가시면 해당 주제에 대한 내용을 확인할 수 있습니다.
 
 ### 1. 다중 서버환경에서 세션은 어떻게 공유하고 관리해야 할까?
-https://hyuntaeknote.tistory.com/4
+* https://hyuntaeknote.tistory.com/4
