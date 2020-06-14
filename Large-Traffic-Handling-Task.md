@@ -27,4 +27,4 @@
 
 #### 12. S3 API를 활용한 Bulk Delete하기.
 
-#### 13. 
+#### 13. Redis Pipeline 을 활용한 Customed multiSet 구현하기.
