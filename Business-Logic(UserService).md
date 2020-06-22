@@ -34,12 +34,12 @@ Host: localhost.com
 
 ~~~json
 {
-	"userId":"test111",
-	"password":"Test1234@@",
-	"email":"test1@gmail.com",
-	"name":"test1",
-	"nickname":"hooligan",
-	"birth":"2020-01-01"
+    "userId":"test111",
+    "password":"Test1234@@",
+    "email":"test1@gmail.com",
+    "name":"test1",
+    "nickname":"hooligan",
+    "birth":"2020-01-01"
 }
 ~~~
 
@@ -79,40 +79,44 @@ GET /users?userId=test123
 * 성공: HttpStatus 200 OK
 * 실패: HttpStatus 409 CONFLICT
 
+## 로그인 하기
+
+사용자 인증을 하는 API입니다.
+
+userId와 password를 에 담아서  `POST`로 요청합니다. 응답은 HttpStatus 객체가 반환됩니다.
+
+### :pushpin: 화면
+
+![login](https://user-images.githubusercontent.com/54772162/85303598-ab241300-b4e5-11ea-9f81-6140f24e3681.JPG)
+
 ### :pushpin: Request
 
 #### :white_check_mark: URL
 
 ~~~http
-POST /users
+POST /users/login
 Host: localhost.com
 ~~~
 
 #### :white_check_mark: Parameter
 
-| Name     | Type   | Description                                                  | Required |
-| -------- | ------ | ------------------------------------------------------------ | :------: |
-| userId   | String | 사용자 Id로써, 영문 소문자와 숫자의 조합으로 6~20자 이내로 작성해야만 합니다. |    O     |
-| password | String | 비밀번호 영문 대소문자, 숫자, 특수문자를 각 1개씩 포함해야만 합니다.(8~12자 이내) |    O     |
-| email    | String | 이메일을 입력합니다.                                         |    O     |
-| name     | String | 사용자 이름을 입력합니다.                                    |    O     |
-| nickname | String | 사용자  별칭을 입력합니다.                                   |    O     |
-| birth    | Date   | 생년월일을 입력합니다.                                       |    X     |
+| Name     | Type   | Description                               | Required |
+| -------- | ------ | ----------------------------------------- | :------: |
+| userId   | String | Login 하고자 하는 User의 Id를 입력합니다. |    O     |
+| password | String | Id에 대응하는 Password를 입력합니다.      |    O     |
+
 
 #### :white_check_mark: Example
 
 ~~~json
 {
-	"userId":"test111",
-	"password":"Test1234@@",
-	"email":"test1@gmail.com",
-	"name":"test1",
-	"nickname":"hooligan",
-	"birth":"2020-01-01"
+    "userId":"test111",
+    "password":"Test1234@@",
 }
 ~~~
 
 ### :pushpin: Response
 
-* 성공: HttpStatus 201 CREATED
+* 성공: HttpStatus 200 OK
+* 실패: HttpStatus 400 Bad_REQUEST
 
