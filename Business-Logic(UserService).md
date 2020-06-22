@@ -135,6 +135,49 @@ POST /users/logout
 Host: localhost:8080
 ~~~
 
-#### :white_check_mark: :pushpin: Response
+### :pushpin: Response
 
 * 성공: HttpStatus 204 NO_CONTENT
+
+## 프로필 수정하기
+
+등록된 User의 프로필 정보를 수정하는 API입니다.
+
+User Profile에 업데이트할 내용을 RequestBody에 담아서 `PUT`으로 요청합니다. 응답은 HttpStatus 객체가 반환됩니다.
+
+### :pushpin: 화면
+
+![profile_update](https://user-images.githubusercontent.com/54772162/85312789-4ae79e00-b4f2-11ea-8212-aaa878c6b3b6.JPG)
+
+
+
+### :pushpin: Request
+
+#### :white_check_mark: URL
+
+ ~~~http
+PUT /users/account
+Host: localhost:8080
+ ~~~
+
+#### :white_check_mark: Parameter
+
+| Name     | Type   | Description                   | Required |
+| -------- | ------ | ----------------------------- | :------: |
+| nickname | String | 수정할 nickname을 입력합니다. |    X     |
+| email    | String | 수정할 email을 입력합니다.    |    X     |
+| birth    | date   | 수정할 생년월일을 입력합니다. |    X     |
+
+#### :white_check_mark: Example
+
+~~~json
+{
+    "email":"test2@gmail.com",
+    "nickname":"test2",
+    "birth":"2020-01-30"
+}
+~~~
+
+### :pushpin: Response
+
+* 성공: HttpStatus 200 OK
