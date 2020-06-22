@@ -14,9 +14,10 @@ AGORA 어플리케이션에 회원가입을 하는 API입니다.
 
 #### :white_check_mark: URL
 
-`POST /users` 
-
-`Host: localhost.com`
+~~~http
+POST /users
+Host: localhost.com
+~~~
 
 #### :white_check_mark: Parameter
 
@@ -45,3 +46,36 @@ AGORA 어플리케이션에 회원가입을 하는 API입니다.
 ### :pushpin: Response
 
 * HttpStatus 201 CREATED
+
+## 중복확인 하기
+
+회원가입 시에 Database 내에 해당 Id가 존재하는지 여부를 확인하는 API입니다.
+
+userId를 Requset Parameter에 담아서  `GET`으로 요청합니다. 응답은 HttpStatus 객체가 반환됩니다.
+
+### :pushpin: Request
+
+#### :white_check_mark: URL
+
+~~~http
+GET /users/?userId={userId}
+Host: localhost.com
+~~~
+
+#### :white_check_mark: Parameter
+
+| Name   | Type   | Description                 | Required |
+| ------ | ------ | --------------------------- | :------: |
+| userId | String | 중복확인을 위한 사용자 Id값 |    O     |
+
+#### :white_check_mark: Example
+
+~~~http
+GET /users?userId=test123
+~~~
+
+### :pushpin: Response
+
+* 성공: HttpStatus 200 OK
+* 실패: HttpStatus 409 CONFLICT
+
