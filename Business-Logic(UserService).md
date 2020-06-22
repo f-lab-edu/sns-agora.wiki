@@ -24,7 +24,7 @@ Host: localhost:8080
 | Name     | Type   | Description                                                  | Required |
 | -------- | ------ | ------------------------------------------------------------ | :------: |
 | userId   | String | 사용자 Id로써, 영문 소문자와 숫자의 조합으로 6~20자 이내로 작성해야만 합니다. |    O     |
-| password | String | 비밀번호 영문 대소문자, 숫자, 특수문자를 각 1개씩 포함해야만 합니다.(8~12자 이내) |    O     |
+| password | String | 비밀번호 영문 대소문자, 숫자, 특수문자를 각 1개씩 포함해야만 합니다.(8~12자 이내, 사용 가능한 특수문자: ~!@#$%^&*()_+) |    O     |
 | email    | String | 이메일을 입력합니다.                                         |    O     |
 | name     | String | 사용자 이름을 입력합니다.                                    |    O     |
 | nickname | String | 사용자  별칭을 입력합니다.                                   |    O     |
@@ -181,3 +181,43 @@ Host: localhost:8080
 ### :pushpin: Response
 
 * 성공: HttpStatus 200 OK
+
+## 패스워드 변경하기
+
+등록된 User의 패스워드를 수정하는 API입니다.
+
+User Profile에 업데이트할 내용을 RequestBody에 담아서 `PUT`으로 요청합니다. 응답은 HttpStatus 객체가 반환됩니다.
+
+### :pushpin: 화면
+
+![password_update](https://user-images.githubusercontent.com/54772162/85314976-36f16b80-b4f5-11ea-94f8-3597f19d9c49.JPG)
+
+### :pushpin: Request
+
+#### :white_check_mark: URL
+
+ ~~~http
+PUT /users/account/password
+Host: localhost:8080
+ ~~~
+
+#### :white_check_mark: Parameter
+
+| Name            | Type   | Description                                                  | Required |
+| --------------- | ------ | ------------------------------------------------------------ | :------: |
+| currentPassword | String | 올바른 User인지 확인을 위한 password를 입력합니다.           |    O     |
+| newPassword     | String | 수정할 password를 입력합니다. 비밀번호 영문 대소문자, 숫자, 특수문자를 각 1개씩 포함해야만 합니다.(8~12자 이내, 사용 가능한 특수문자: ~!@#$%^&*()_+) |          |
+
+#### :white_check_mark: Example
+
+~~~json
+{
+	"currentPassword":"Test1234@@",
+	"newPassword":"Test1234!!"
+}
+~~~
+
+### :pushpin: Response
+
+* 성공: HttpStatus 200 OK
+
