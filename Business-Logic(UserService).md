@@ -212,8 +212,8 @@ Host: localhost:8080
 
 ~~~json
 {
-	"currentPassword":"Test1234@@",
-	"newPassword":"Test1234!!"
+    "currentPassword":"Test1234@@",
+    "newPassword":"Test1234!!"
 }
 ~~~
 
