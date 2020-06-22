@@ -120,3 +120,21 @@ Host: localhost:8080
 * 성공: HttpStatus 200 OK
 * 실패: HttpStatus 400 Bad_REQUEST
 
+## 로그아웃 하기
+
+인증된 사용자의 세션 객체를 무효화하는 API입니다.
+
+별도의 파라미터가 존재하지 않으며 `POST`로 요청합니다. 응답은 HttpStatus 객체가 반환됩니다.
+
+### :pushpin: Request
+
+#### :white_check_mark: URL
+
+~~~http
+POST /users/logout
+Host: localhost:8080
+~~~
+
+#### :white_check_mark: :pushpin: Response
+
+* 성공: HttpStatus 204 NO_CONTENT
