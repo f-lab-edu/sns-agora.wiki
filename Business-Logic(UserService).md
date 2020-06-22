@@ -16,7 +16,7 @@ AGORA 어플리케이션에 회원가입을 하는 API입니다.
 
 ~~~http
 POST /users
-Host: localhost.com
+Host: localhost:8080
 ~~~
 
 #### :white_check_mark: Parameter
@@ -59,7 +59,7 @@ userId를 Requset Parameter에 담아서  `GET`으로 요청합니다. 응답은
 
 ~~~http
 GET /users/?userId={userId}
-Host: localhost.com
+Host: localhost:8080
 ~~~
 
 #### :white_check_mark: Parameter
@@ -95,7 +95,7 @@ userId와 password를 에 담아서  `POST`로 요청합니다. 응답은 HttpSt
 
 ~~~http
 POST /users/login
-Host: localhost.com
+Host: localhost:8080
 ~~~
 
 #### :white_check_mark: Parameter
