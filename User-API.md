@@ -262,3 +262,15 @@ GET http://localhost:8080/users/test123
 | nickname | String | User가 지정한 nickname을 의미합니다.         |
 | email    | String | User가 지정한 email 정보를 의미합니다.       |
 | birth    | Date   | User의 생년월일 정보를 의미합니다.           |
+
+#### :white_check_mark: Example
+
+~~~json
+{
+    "id":"1",
+    "nickname":"test1",
+    "email":"test1@gmail.com",
+    "birth":"2020-01-01"
+}
+~~~
+
