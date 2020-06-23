@@ -221,3 +221,44 @@ Host: localhost:8080
 
 * 성공: HttpStatus 200 OK
 
+## 프로필 조회하기
+
+타깃 User의 프로필을 조회하는 API입니다.
+
+타깃 유저의 Id를 PathVariable로 받아서 `GET`으로 요청합니다. 응답은 HttpStatus 객체와 UserProfile 객체가 반환됩니다.
+
+### :pushpin: 화면
+
+![profile_page](https://user-images.githubusercontent.com/54772162/85385439-47e5bf80-b57d-11ea-8cf5-76e2fb269a76.JPG)
+
+### :pushpin: Request
+
+#### :white_check_mark: URL
+
+ ~~~http
+PUT /users/{targetId}
+Host: localhost:8080
+ ~~~
+
+#### :white_check_mark: Parameter
+
+| Name     | Type   | Description                             | Required |
+| -------- | ------ | --------------------------------------- | :------: |
+| targetId | String | 조회하고자 하는 User의 Id를 입력합니다. |    O     |
+
+#### :white_check_mark: Example
+
+~~~http
+GET http://localhost:8080/users/test123
+~~~
+
+### :pushpin: Response
+
+* 성공: HttpStatus 200 OK
+
+| Name     | Type   | Description                                  |
+| -------- | ------ | -------------------------------------------- |
+| id       | int    | Database에 저장된 User의 Index를 나타냅니다. |
+| nickname | String | User가 지정한 nickname을 의미합니다.         |
+| email    | String | User가 지정한 email 정보를 의미합니다.       |
+| birth    | Date   | User의 생년월일 정보를 의미합니다.           |
