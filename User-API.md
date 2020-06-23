@@ -313,7 +313,7 @@ Host: localhost:8080
 
 ~~~json
 {
-	"password":"Test1234@@"
+    "password":"Test1234@@"
 }
 ~~~
 
