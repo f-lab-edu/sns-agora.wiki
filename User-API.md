@@ -234,6 +234,7 @@ Host: localhost:8080
 타깃 User의 프로필을 조회하는 API입니다.
 
 타깃 유저의 Id를 PathVariable로 받아서 `GET`으로 요청합니다. 응답은 HttpStatus 객체와 UserProfile 객체가 반환됩니다.
+Profile에 이미지 첨부는 추가 작업 예정입니다.
 
 ### :pushpin: 화면
 
