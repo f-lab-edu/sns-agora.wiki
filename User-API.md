@@ -6,7 +6,8 @@ User API에 대한 설명을 작성하는 공간입니다.
 [4. 로그아웃 하기](#로그아웃-하기)   
 [5. 프로필 수정하기](#프로필-수정하기)  
 [6. 패스워드 변경하기](#패스워드-변경하기)  
-[7. 프로필 조회하기](#프로필-조회하기)
+[7. 프로필 조회하기](#프로필-조회하기)  
+[8. 회원 탈퇴하기](#회원-탈퇴하기)  
  
 ## 회원가입하기
 
@@ -245,7 +246,7 @@ Profile에 이미지 첨부는 추가 작업 예정입니다.
 #### :white_check_mark: URL
 
  ~~~http
-PUT /users/{targetId}
+GET /users/{targetId}
 Host: localhost:8080
  ~~~
 
@@ -283,3 +284,40 @@ GET http://localhost:8080/users/test123
 }
 ~~~
 
+## 회원 탈퇴하기
+
+사용자 탈퇴를 처리하는 API입니다.
+
+password 인증을 하고 회원 탈퇴를 진행해야 하기 때문에 password를 RequestBody로 받아서 `DELETE`로 요청합니다. 응답은 HttpStatus 객체가 반환됩니다.
+
+### :pushpin: 화면
+
+![setting](https://user-images.githubusercontent.com/54772162/85410095-9d33c800-b5a1-11ea-96b1-8e5b8413b4b2.JPG)
+
+### :pushpin: Request
+
+#### :white_check_mark: URL
+
+ ~~~http
+DELETE /users/account
+Host: localhost:8080
+ ~~~
+
+#### :white_check_mark: Parameter
+
+| Name     | Type   | Description                                 | Required |
+| -------- | ------ | ------------------------------------------- | :------: |
+| password | String | 비밀번호 인증을 위한 password를 입력합니다. |    O     |
+
+#### :white_check_mark: Example
+
+~~~json
+{
+	"password":"Test1234@@"
+}
+~~~
+
+### :pushpin: Response
+
+* 성공: HttpStatus 204 NO_CONTENT
+* 실패: HttpStatus 400 BAD_REQUEST
