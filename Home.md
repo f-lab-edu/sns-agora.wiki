@@ -79,3 +79,4 @@ https://github.com/f-lab-edu/sns-project/wiki
 * CD란 무엇인가?(참고 사이트)    
 https://www.redhat.com/ko/topics/devops/what-is-ci-cd    
 ## ngrinder 성능 테스트
+https://github.com/f-lab-edu/sns-project/wiki/07.-nGrinder-Test-Scenario-&-Analysis
