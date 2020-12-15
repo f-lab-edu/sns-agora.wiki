@@ -7,5 +7,5 @@
 
 Spring Boot, Maven, MyBatis, Redis, MySQL, Java, IntelliJ, Jenkins, Naver Cloud Platform
 
-## Archetecture
+## Architecture
 ![agora_archetecture_resize](https://user-images.githubusercontent.com/54772162/101143570-6b4b8500-365a-11eb-8b8e-64c5c756aaef.PNG)
